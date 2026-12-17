@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010706-AA6C-ErdosGallaiTriangleThresholdAtChromaticNumberThree",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "4c436f605e6ac51f2276ff864187c9309a7135d91cbe5c386731c6dfae7176a0",
+      "source": {
+        "revision": "be14428eed84819df35c9cf7ae9d15b2a3d93d15",
+        "path": "README.md",
+        "sha256": "96c06ca2f541a8c014f654ce79a8e781e786af958a8c53c49eb1c8ea2cda975b",
+        "authors": [
+          "Paul Erdős",
+          "Tibor Gallai"
+        ],
+        "locator": "Erdős, 1962, printed pages 123–124, Lemma 1 and the sharpness construction. Erdős, 1971, item 3 on page 98. Erdős Problems, problem 1011, additional text.",
+        "prior_credit": "Erdős and Gallai obtained the sharp bound. Béla Andrásfai found it independently. The zero branch follows because any nonbipartite triangle-free graph contains an odd cycle of length at least five."
+      },
+      "reading": {
+        "en": {
+          "statement": "The Erdős–Gallai threshold, also obtained independently by Andrásfai, is\n$$f_3(n)=\n\\begin{cases}\n0, & 0\\le n<5,\\\\\n\\left\\lfloor\\frac{(n-1)^2}{4}\\right\\rfloor+2, & n\\ge 5.\n\\end{cases}$$\nFor $n\\ge 5$, the largest admissible triangle-free edge count is one less than the stated threshold.",
+          "title": "Erdős–Gallai exact triangle-forcing threshold at chromatic number at least three",
+          "value": "Formalize both the sharp edge bound and its attainment, including the orders for which the triangle-free class is empty."
+        },
+        "zh": {
+          "statement": "Erdős 和 Gallai 得到如下阈值，Andrásfai 独立得到同一结果。\n$$f_3(n)=\n\\begin{cases}\n0, & 0\\le n<5,\\\\\n\\left\\lfloor\\frac{(n-1)^2}{4}\\right\\rfloor+2, & n\\ge 5.\n\\end{cases}$$\n当 $n\\ge 5$ 时，满足色数条件的无三角形图的最大边数比该阈值少一。",
+          "title": "Erdős–Gallai 色数至少为三时的精确三角形阈值",
+          "value": "形式化精确边数阈值和达到上界的要求，并覆盖无三角形图类为空的阶数。"
+        }
+      }
+    }
+  }
 }
